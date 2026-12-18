@@ -1,0 +1,134 @@
+:root{
+    --color-texto: #FCFCFC;
+    --color-primario: #262626;
+    --color-secundario: #af2447;
+    --color-fondo: #8293998c;
+    --color-enlace: #fdb837;
+
+    --tamaño-fuente: 20px;
+    --espaciado: 20px;
+    --radio-borde: 7px;
+}
+
+/*formato para hoja*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+body{
+    background-color: var(--color-fondo);
+}
+
+/*Logo*/
+
+.logo img{
+    max-height: 30px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: flex;
+    margin-left: -15%;
+}
+
+.nombrepag{
+    color: rgb(255, 223, 194);
+    font-size: calc(var(--tamaño-fuente) *1.5);
+}
+
+/*menu de interfaz horizontal*/
+
+.header-horizontal{
+    background-color: var(--color-primario);
+    width: 100%;
+    padding: var(--espaciado) 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu{
+    flex: 1;
+}
+
+.lista-de-opciones{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-start;
+    margin-left: 20px;
+}
+
+.enlace-menu{
+    color: var(--color-enlace);
+    text-decoration: none;
+    font-size: var(--tamaño-fuente);
+    padding: 27px 30px;
+    border-radius: var(--radio-borde);
+    transition: background-color 0.3s ease;
+}
+
+.enlace-menu:hover{
+    background-color: var(--color-secundario);
+}
+
+/*boton de registro*/
+
+.registrarboton{
+    list-style: none;
+    background-color: var(--color-enlace);
+    color: var(--color-primario);
+    border-radius: var(--radio-borde);
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+}
+
+.boton-registro{
+    text-decoration: none;
+    color: var(--color-primario);
+}
+
+.registrarboton:hover{
+    background-color: rgb(255, 212, 94);
+}
+
+/*menu vertical*/
+.submenu{
+    background-color: var(--color-primario);
+    width: 250px;
+    height: 100vh;
+    padding: var(--espaciado);
+    display: flex;
+    flex-direction: column;
+}
+
+.lateral{
+    list-style: none;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.enlace-vertical{
+    color: var(--color-texto);
+    text-decoration: none;
+    display: block;
+    background-color: rgb(44, 44, 44);
+    border-radius: var(--radio-borde);
+    font-size: var(--tamaño-fuente);
+    padding: 10px;
+    transition: background-color 0.3s ease;
+    
+}
+
+.enlace-vertical:hover{
+    color: var(--color-enlace);
+    border-bottom-color: var(--color-enlace);
+    background-color: var(--color-fondo);
+    box-shadow: 2px 2px 0px var(--color-enlace);
+}
